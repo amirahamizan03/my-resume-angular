@@ -1,0 +1,123 @@
+/* HEADER BAR */
+.header-bar {
+  width: 100%;
+  background-color: #4b050d;  /* dark red */
+  color: white;               /* text color */
+  text-align: center;
+  padding: 20px 0;
+  font-family: 'Arial', sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  color: #570505;
+}
+
+header {
+  background-color: #610914;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #55040e;
+  color: white;
+}
+
+/* Container: side by side layout */
+.container {
+  display: flex;           /* make children side by side */
+  gap: 20px;               /* optional spacing between panels */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Sidebar styles */
+.sidebar {
+  width: 250px;            /* fixed width for sidebar */
+  background-color: #470303;
+  padding: 20px;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+/* Profile image */
+.profile-img {
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 10px;
+}
+
+/* Main content */
+.content {
+  flex: 1;                 /* take remaining space */
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Menu links */
+.menu a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.menu a:hover {
+  color: #f7f9fc;
+}
+/* Menu container box */
+.menu {
+  background-color: #610914;   /* dark red box */
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;          /* center links */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* optional shadow */
+}
+
+/* Links inside the menu box */
+.menu a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  color: white;               /* white text */
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.menu a:hover {
+  background-color: #7a0b21;  /* slightly lighter on hover */
+  color: #781414;
+}

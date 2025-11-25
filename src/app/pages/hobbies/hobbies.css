@@ -1,0 +1,10 @@
+/* Hobbies page specific styles */
+.hobby-list {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.hobby-list li {
+  margin: 5px 0;
+  color: #ff6600;
+}
